@@ -24,8 +24,9 @@ The ADC/DAC interface connects the gradient controller to the Red Pitaya MRI con
 
 -   16-bit ADC/DAC interface (design target) ADS8331/AD5686
 -   REF5025 and REF5050 precision voltage references
--   Three independent gradient channels
+-   Four independent gradient channels
 -   Gradient waveform generation and current monitoring
+-   It uses commercial grade audio amp output stage (In my case Yamaha V-650)
 
 ## Functional Block Diagram
 
