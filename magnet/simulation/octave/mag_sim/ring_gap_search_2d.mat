@@ -1,0 +1,5886 @@
+# Created by Octave 7.1.0, Fri Dec 04 10:27:18 2026 CET <stanic@ubuntu003>
+# name: searchResult
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: results
+# type: struct
+# ndims: 2
+ 30 1
+# length: 14
+# name: gaps
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.010999999999999999 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.01 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.01 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.010999999999999999 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.01 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.01 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.010999999999999999 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.010999999999999999 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.012 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.01 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.01 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.012 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.010999999999999999 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.012 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.010999999999999999 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.012 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.013000000000000001 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.013000000000000001 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.012 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.012 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.013000000000000001 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.013000000000000001 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.014 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.014999999999999999 0.014 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.013000000000000001 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.013000000000000001 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.014 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.014 0.0030000000000000001 0.001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.014 0.0030000000000000001 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.017000000000000001 0.014 0.0030000000000000001 0.001
+
+
+
+
+
+# name: Z0
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.127 -0.097000000000000003 -0.064000000000000001 -0.023 0.023 0.064000000000000001 0.097000000000000003 0.127
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1275 -0.096500000000000002 -0.063500000000000001 -0.0235 0.0235 0.063500000000000001 0.096500000000000002 0.1275
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1265 -0.096500000000000002 -0.063500000000000001 -0.0235 0.0235 0.063500000000000001 0.096500000000000002 0.1265
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1265 -0.096500000000000002 -0.063500000000000001 -0.022499999999999999 0.022499999999999999 0.063500000000000001 0.096500000000000002 0.1265
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.126 -0.096000000000000002 -0.063 -0.023 0.023 0.063 0.096000000000000002 0.126
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.127 -0.096000000000000002 -0.063 -0.023 0.023 0.063 0.096000000000000002 0.127
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1275 -0.096500000000000002 -0.063500000000000001 -0.022499999999999999 0.022499999999999999 0.063500000000000001 0.096500000000000002 0.1275
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.128 -0.097000000000000003 -0.064000000000000001 -0.023 0.023 0.064000000000000001 0.097000000000000003 0.128
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1275 -0.097500000000000003 -0.064500000000000002 -0.022499999999999999 0.022499999999999999 0.064500000000000002 0.097500000000000003 0.1275
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1255 -0.095500000000000002 -0.0625 -0.022499999999999999 0.022499999999999999 0.0625 0.095500000000000002 0.1255
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1265 -0.095500000000000002 -0.0625 -0.022499999999999999 0.022499999999999999 0.0625 0.095500000000000002 0.1265
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1285 -0.097500000000000003 -0.064500000000000002 -0.022499999999999999 0.022499999999999999 0.064500000000000002 0.097500000000000003 0.1285
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1275 -0.097500000000000003 -0.064500000000000002 -0.0235 0.0235 0.064500000000000002 0.097500000000000003 0.1275
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.128 -0.098000000000000004 -0.065000000000000002 -0.023 0.023 0.065000000000000002 0.098000000000000004 0.128
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1285 -0.097500000000000003 -0.064500000000000002 -0.0235 0.0235 0.064500000000000002 0.097500000000000003 0.1285
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.129 -0.098000000000000004 -0.065000000000000002 -0.023 0.023 0.065000000000000002 0.098000000000000004 0.129
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1285 -0.098500000000000004 -0.065500000000000003 -0.022499999999999999 0.022499999999999999 0.065500000000000003 0.098500000000000004 0.1285
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1295 -0.098500000000000004 -0.065500000000000003 -0.022499999999999999 0.022499999999999999 0.065500000000000003 0.098500000000000004 0.1295
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1285 -0.098500000000000004 -0.065500000000000003 -0.0235 0.0235 0.065500000000000003 0.098500000000000004 0.1285
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1295 -0.098500000000000004 -0.065500000000000003 -0.0235 0.0235 0.065500000000000003 0.098500000000000004 0.1295
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.129 -0.099000000000000005 -0.066000000000000003 -0.023 0.023 0.066000000000000003 0.099000000000000005 0.129
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.13 -0.099000000000000005 -0.066000000000000003 -0.023 0.023 0.066000000000000003 0.099000000000000005 0.13
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1295 -0.099500000000000005 -0.066500000000000004 -0.022499999999999999 0.022499999999999999 0.066500000000000004 0.099500000000000005 0.1295
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1305 -0.099500000000000005 -0.066500000000000004 -0.022499999999999999 0.022499999999999999 0.066500000000000004 0.099500000000000005 0.1305
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1295 -0.099500000000000005 -0.066500000000000004 -0.0235 0.0235 0.066500000000000004 0.099500000000000005 0.1295
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1305 -0.099500000000000005 -0.066500000000000004 -0.0235 0.0235 0.066500000000000004 0.099500000000000005 0.1305
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.13 -0.10000000000000001 -0.067000000000000004 -0.023 0.023 0.067000000000000004 0.10000000000000001 0.13
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.13100000000000001 -0.10000000000000001 -0.067000000000000004 -0.023 0.023 0.067000000000000004 0.10000000000000001 0.13100000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.1305 -0.10050000000000001 -0.067500000000000004 -0.0235 0.0235 0.067500000000000004 0.10050000000000001 0.1305
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.13150000000000001 -0.10050000000000001 -0.067500000000000004 -0.0235 0.0235 0.067500000000000004 0.10050000000000001 0.13150000000000001
+
+
+
+
+
+# name: Bcentre
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+0.064643378826791401
+
+
+# name: <cell-element>
+# type: scalar
+0.064727922742847999
+
+
+# name: <cell-element>
+# type: scalar
+0.06484435729537931
+
+
+# name: <cell-element>
+# type: scalar
+0.065029029250971065
+
+
+# name: <cell-element>
+# type: scalar
+0.065233208533767142
+
+
+# name: <cell-element>
+# type: scalar
+0.065115683377115485
+
+
+# name: <cell-element>
+# type: scalar
+0.064912594698439893
+
+
+# name: <cell-element>
+# type: scalar
+0.064528026871941743
+
+
+# name: <cell-element>
+# type: scalar
+0.064442402833335896
+
+
+# name: <cell-element>
+# type: scalar
+0.065622041563808076
+
+
+# name: <cell-element>
+# type: scalar
+0.065503417802878772
+
+
+# name: <cell-element>
+# type: scalar
+0.064328125465508743
+
+
+# name: <cell-element>
+# type: scalar
+0.064257730877743946
+
+
+# name: <cell-element>
+# type: scalar
+0.064059975486667808
+
+
+# name: <cell-element>
+# type: scalar
+0.06414345350991689
+
+
+# name: <cell-element>
+# type: scalar
+0.063946764692982314
+
+
+# name: <cell-element>
+# type: scalar
+0.063862241472999709
+
+
+# name: <cell-element>
+# type: scalar
+0.063750089240294086
+
+
+# name: <cell-element>
+# type: scalar
+0.063677569517407884
+
+
+# name: <cell-element>
+# type: scalar
+0.06356541728470233
+
+
+# name: <cell-element>
+# type: scalar
+0.0634830741320936
+
+
+# name: <cell-element>
+# type: scalar
+0.063371972448817246
+
+
+# name: <cell-element>
+# type: scalar
+0.063288617283615151
+
+
+# name: <cell-element>
+# type: scalar
+0.063178558141667618
+
+
+# name: <cell-element>
+# type: scalar
+0.063103945328023492
+
+
+# name: <cell-element>
+# type: scalar
+0.062993886186075862
+
+
+# name: <cell-element>
+# type: scalar
+0.062912743410708141
+
+
+# name: <cell-element>
+# type: scalar
+0.062803718807222617
+
+
+# name: <cell-element>
+# type: scalar
+0.062536923530913113
+
+
+# name: <cell-element>
+# type: scalar
+0.06242892546999048
+
+
+
+
+
+# name: eB0
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.7285738017962699e-17 1.4940885449298773e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 9.2841447837706892e-18 -1.6082757611599068e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 8.8533503736694678e-18 -9.7283374186915074e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 7.1609495483265064e-18 -1.6369745461730785e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -3.6519438759777736e-18 1.5224548247409563e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -3.0075191447960758e-18 -8.478045452979247e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 5.9172333748885719e-18 -2.2718000536268493e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -2.1031668497347359e-17 1.7976864898826834e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -2.4517725518576828e-18 -2.6945263763086611e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -8.9404324522780777e-18 1.4440545998852003e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -5.7185884126026619e-18 3.6110169278887321e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -8.0323082473772449e-18 2.1528668195116797e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -7.7154758683129709e-19 4.0468144650457356e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.6954135848260832e-17 1.1834136401603428e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -4.67487922475928e-18 8.9201738378776179e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.3946285142370027e-17 1.1394792158351006e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 2.944276227450459e-18 -2.8390391282529266e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 3.8479739461082241e-18 -3.0214121188066172e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 3.8041368390906795e-18 -2.1662151446068239e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 6.417624956419916e-18 -2.3479308668382737e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.1486360710104729e-17 1.3185881773499055e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -5.4193067088071352e-18 1.4238184676852105e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -2.119845300300691e-18 -3.0247057732612406e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.7026850163322944e-18 -8.3458379737547508e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 4.5113261641000261e-19 4.026846227369619e-19
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 8.740076998726159e-19 -4.9280588000509808e-18
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -7.613043098059888e-18 5.5537411309729762e-19
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.2676292762760418e-17 1.3486987129763548e-20
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 1.7472437725816812e-18 -1.8833662525386261e-17
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 1.9298298176706028e-18 -1.5718477644882914e-17
+
+
+
+
+
+# name: statsMagnitude
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064651626863829886
+
+
+# name: minimum
+# type: scalar
+0.064608102254728447
+
+
+# name: maximum
+# type: scalar
+0.064755064205282417
+
+
+# name: std
+# type: scalar
+2.0764524747960314e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014696195055396988
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010343734145253081
+
+
+# name: peakToPeakPpm
+# type: scalar
+2273.1361557769164
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1599.9186172127102
+
+
+# name: standardDeviationPpm
+# type: scalar
+321.17559534417956
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064737992656801135
+
+
+# name: minimum
+# type: scalar
+0.064692435914763424
+
+
+# name: maximum
+# type: scalar
+0.064852341549579709
+
+
+# name: std
+# type: scalar
+2.3347354813164518e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015990563481628473
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011434889277857352
+
+
+# name: peakToPeakPpm
+# type: scalar
+2470.0431424248932
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1766.3336177996314
+
+
+# name: standardDeviationPpm
+# type: scalar
+360.64378667001705
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064855942118753687
+
+
+# name: minimum
+# type: scalar
+0.064801040425603168
+
+
+# name: maximum
+# type: scalar
+0.064972844672463073
+
+
+# name: std
+# type: scalar
+2.4909953668361435e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017180424685990514
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011690255370938596
+
+
+# name: peakToPeakPpm
+# type: scalar
+2649.0132013705861
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1802.4956525237574
+
+
+# name: standardDeviationPpm
+# type: scalar
+384.08128622586912
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065030920538223902
+
+
+# name: minimum
+# type: scalar
+0.064953169152520973
+
+
+# name: maximum
+# type: scalar
+0.065124460961071232
+
+
+# name: std
+# type: scalar
+2.4193906802539728e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.0001712918085502585
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.3540422847329663e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2634.0055950703713
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1438.3991810841496
+
+
+# name: standardDeviationPpm
+# type: scalar
+372.03697260165683
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065238292969657025
+
+
+# name: minimum
+# type: scalar
+0.06516986223914556
+
+
+# name: maximum
+# type: scalar
+0.065345048481677284
+
+
+# name: std
+# type: scalar
+2.3095808076513786e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017518624253172466
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010675551202025957
+
+
+# name: peakToPeakPpm
+# type: scalar
+2685.3284253345732
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1636.3933996542892
+
+
+# name: standardDeviationPpm
+# type: scalar
+354.0222624656331
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065119253758297413
+
+
+# name: minimum
+# type: scalar
+0.06504290462229026
+
+
+# name: maximum
+# type: scalar
+0.065223439416089657
+
+
+# name: std
+# type: scalar
+2.4435682440478466e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.0001805347937993973
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010418565779224398
+
+
+# name: peakToPeakPpm
+# type: scalar
+2772.3719695788714
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1599.9209416457536
+
+
+# name: standardDeviationPpm
+# type: scalar
+375.245123833516
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064912974796758435
+
+
+# name: minimum
+# type: scalar
+0.064827279620794653
+
+
+# name: maximum
+# type: scalar
+0.06500399156015528
+
+
+# name: std
+# type: scalar
+2.6544688165985668e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017671193936062701
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.1016763396845057e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2722.2899568831881
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1402.1351460446419
+
+
+# name: standardDeviationPpm
+# type: scalar
+408.92730997303227
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064534763227803396
+
+
+# name: minimum
+# type: scalar
+0.064483275580541635
+
+
+# name: maximum
+# type: scalar
+0.064635693172930483
+
+
+# name: std
+# type: scalar
+2.035463464866173e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015241759238884822
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010092994512708731
+
+
+# name: peakToPeakPpm
+# type: scalar
+2361.7905259964205
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1563.9624301527433
+
+
+# name: standardDeviationPpm
+# type: scalar
+315.40573840507062
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064447288206149353
+
+
+# name: minimum
+# type: scalar
+0.064393543475345066
+
+
+# name: maximum
+# type: scalar
+0.064537233885931494
+
+
+# name: std
+# type: scalar
+1.8814718938291014e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014369041058642784
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.9945679782141297e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2229.5803995165984
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1395.6472380099149
+
+
+# name: standardDeviationPpm
+# type: scalar
+291.93965272996195
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065620607807717724
+
+
+# name: minimum
+# type: scalar
+0.065517033382304302
+
+
+# name: maximum
+# type: scalar
+0.065717267041612792
+
+
+# name: std
+# type: scalar
+3.2451046050758399e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.0002002336593084908
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010357442541342188
+
+
+# name: peakToPeakPpm
+# type: scalar
+3051.3837953957668
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1578.3825976881665
+
+
+# name: standardDeviationPpm
+# type: scalar
+494.52522820036711
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065500471167506305
+
+
+# name: minimum
+# type: scalar
+0.065389002528652665
+
+
+# name: maximum
+# type: scalar
+0.065594544000752417
+
+
+# name: std
+# type: scalar
+3.54425362539033e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020554147209975171
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011146863885364011
+
+
+# name: peakToPeakPpm
+# type: scalar
+3138.0151689919053
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1701.7990384920749
+
+
+# name: standardDeviationPpm
+# type: scalar
+541.10353135117214
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064331502714824615
+
+
+# name: minimum
+# type: scalar
+0.064269774358131637
+
+
+# name: maximum
+# type: scalar
+0.064418987135318739
+
+
+# name: std
+# type: scalar
+1.9905360053378422e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014921277718710213
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.7484420494124415e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2319.4355936087495
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1359.9001547023465
+
+
+# name: standardDeviationPpm
+# type: scalar
+309.41854633206651
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064272319462947661
+
+
+# name: minimum
+# type: scalar
+0.064197503508390888
+
+
+# name: maximum
+# type: scalar
+0.064385707929715305
+
+
+# name: std
+# type: scalar
+2.9180636377822704e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00018820442132441717
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011338846676764436
+
+
+# name: peakToPeakPpm
+# type: scalar
+2928.2344700958724
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1764.1881873115169
+
+
+# name: standardDeviationPpm
+# type: scalar
+454.01561078941683
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064071059487360346
+
+
+# name: minimum
+# type: scalar
+0.064016835164442495
+
+
+# name: maximum
+# type: scalar
+0.064170710218718285
+
+
+# name: std
+# type: scalar
+2.2741923167274692e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015387505427578996
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.9650731357939226e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2401.6311811754217
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1555.3158033479667
+
+
+# name: standardDeviationPpm
+# type: scalar
+354.94844863243003
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064156530224520961
+
+
+# name: minimum
+# type: scalar
+0.064091044204719047
+
+
+# name: maximum
+# type: scalar
+0.064267427204294778
+
+
+# name: std
+# type: scalar
+2.6438215321746774e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017638299957573045
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011089697977381685
+
+
+# name: peakToPeakPpm
+# type: scalar
+2749.260269507467
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1728.5376778595089
+
+
+# name: standardDeviationPpm
+# type: scalar
+412.08923283762545
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063956340724936542
+
+
+# name: minimum
+# type: scalar
+0.063911433908993759
+
+
+# name: maximum
+# type: scalar
+0.064053546170495732
+
+
+# name: std
+# type: scalar
+2.0657627742721684e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014211226150197265
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.7205445559189751e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2222.0198949963246
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1519.8719072632841
+
+
+# name: standardDeviationPpm
+# type: scalar
+322.99577350064504
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063869797336237225
+
+
+# name: minimum
+# type: scalar
+0.063836322884553751
+
+
+# name: maximum
+# type: scalar
+0.063955692583274076
+
+
+# name: std
+# type: scalar
+1.7523136290228647e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00011936969872032577
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.5895247036851807e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1868.9537731255657
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1344.8492185541695
+
+
+# name: standardDeviationPpm
+# type: scalar
+274.35716130395019
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063756141346484982
+
+
+# name: minimum
+# type: scalar
+0.063716603812165942
+
+
+# name: maximum
+# type: scalar
+0.063839637362891666
+
+
+# name: std
+# type: scalar
+1.6707144664167077e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00012303355072572353
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.3496016406683915e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1929.752148221979
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1309.6152722436868
+
+
+# name: standardDeviationPpm
+# type: scalar
+262.04761316045636
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063694837622827863
+
+
+# name: minimum
+# type: scalar
+0.06360213952702426
+
+
+# name: maximum
+# type: scalar
+0.06380425117153668
+
+
+# name: std
+# type: scalar
+3.4991630940926042e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020211164451242047
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010941354870881714
+
+
+# name: peakToPeakPpm
+# type: scalar
+3173.1244172288275
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1717.7773394559051
+
+
+# name: standardDeviationPpm
+# type: scalar
+549.363688594839
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063581177861560062
+
+
+# name: minimum
+# type: scalar
+0.063497786682652851
+
+
+# name: maximum
+# type: scalar
+0.06368816174366021
+
+
+# name: std
+# type: scalar
+3.1651743922597676e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00019037506100735846
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010698388210014786
+
+
+# name: peakToPeakPpm
+# type: scalar
+2994.204690920888
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1682.6344792336449
+
+
+# name: standardDeviationPpm
+# type: scalar
+497.81625611773552
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063496673980563328
+
+
+# name: minimum
+# type: scalar
+0.063425569226529865
+
+
+# name: maximum
+# type: scalar
+0.06359209022114376
+
+
+# name: std
+# type: scalar
+2.7258746993683796e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00016652099461389458
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.5416240580431522e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2622.5152307169278
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1502.6966705317343
+
+
+# name: standardDeviationPpm
+# type: scalar
+429.29409187680983
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063384069306809745
+
+
+# name: minimum
+# type: scalar
+0.063322255207154607
+
+
+# name: maximum
+# type: scalar
+0.063477101994604088
+
+
+# name: std
+# type: scalar
+2.4207049502359023e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015484678744948077
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.303268779434215e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2442.9922083409783
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1467.7613604140604
+
+
+# name: standardDeviationPpm
+# type: scalar
+381.91062465846306
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063298527720583725
+
+
+# name: minimum
+# type: scalar
+0.063249161360252507
+
+
+# name: maximum
+# type: scalar
+0.063379937747871457
+
+
+# name: std
+# type: scalar
+1.9964881388165436e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00013077638761894994
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.1410027287731612e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2066.0257406970213
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1286.1282911207159
+
+
+# name: standardDeviationPpm
+# type: scalar
+315.40830580287189
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063186970417020427
+
+
+# name: minimum
+# type: scalar
+0.063146876631790569
+
+
+# name: maximum
+# type: scalar
+0.063266042841482767
+
+
+# name: std
+# type: scalar
+1.7533617398763163e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00011916620969219804
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+7.9072424462339752e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1885.9301040345292
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1251.4039514868134
+
+
+# name: standardDeviationPpm
+# type: scalar
+277.48786313135531
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063123576385423819
+
+
+# name: minimum
+# type: scalar
+0.063014978002723029
+
+
+# name: maximum
+# type: scalar
+0.06322857503961124
+
+
+# name: std
+# type: scalar
+4.1160675460915145e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00021359703688821063
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010859838270078914
+
+
+# name: peakToPeakPpm
+# type: scalar
+3383.79174817372
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1720.4092182246211
+
+
+# name: standardDeviationPpm
+# type: scalar
+652.0650099036493
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063012015288074735
+
+
+# name: minimum
+# type: scalar
+0.062912693274261092
+
+
+# name: maximum
+# type: scalar
+0.063114645712657916
+
+
+# name: std
+# type: scalar
+3.7532266698257831e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020195243839682409
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.0001026304245831805
+
+
+# name: peakToPeakPpm
+# type: scalar
+3204.9830095665002
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1628.7437263191882
+
+
+# name: standardDeviationPpm
+# type: scalar
+595.63666590681089
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062928546813752942
+
+
+# name: minimum
+# type: scalar
+0.062842517499722736
+
+
+# name: maximum
+# type: scalar
+0.063019301858139878
+
+
+# name: std
+# type: scalar
+3.2651517319760349e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017678435841714246
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.075504438693649e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2809.2871577086298
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1442.1919618697139
+
+
+# name: standardDeviationPpm
+# type: scalar
+518.86653948005062
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062818025392826674
+
+
+# name: minimum
+# type: scalar
+0.062741252580980317
+
+
+# name: maximum
+# type: scalar
+0.062906458210859509
+
+
+# name: std
+# type: scalar
+2.9145697494391579e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00016520562987919207
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.8432818032835314e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2629.9080374795935
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1407.7618244099353
+
+
+# name: standardDeviationPpm
+# type: scalar
+463.97029056758271
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062558608931816737
+
+
+# name: minimum
+# type: scalar
+0.062436040490160043
+
+
+# name: maximum
+# type: scalar
+0.062658774142510462
+
+
+# name: std
+# type: scalar
+4.7134035432340912e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00022273365235041948
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00012256844165669384
+
+
+# name: peakToPeakPpm
+# type: scalar
+3560.3996980364309
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1959.2577864108587
+
+
+# name: standardDeviationPpm
+# type: scalar
+753.43803574201547
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062449115649722296
+
+
+# name: minimum
+# type: scalar
+0.06233578595367565
+
+
+# name: maximum
+# type: scalar
+0.062546973655632984
+
+
+# name: std
+# type: scalar
+4.3361439744652259e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00021118770195733411
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011332969604664622
+
+
+# name: peakToPeakPpm
+# type: scalar
+3381.7564870235797
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1814.7526168715278
+
+
+# name: standardDeviationPpm
+# type: scalar
+694.34833934025585
+
+
+
+
+
+
+
+# name: statsParallel
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064651622933712877
+
+
+# name: minimum
+# type: scalar
+0.064608102254728447
+
+
+# name: maximum
+# type: scalar
+0.064755054319753494
+
+
+# name: std
+# type: scalar
+2.0760771457747742e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014695206502504665
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010343138604061719
+
+
+# name: peakToPeakPpm
+# type: scalar
+2272.9833893839941
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1599.826599042457
+
+
+# name: standardDeviationPpm
+# type: scalar
+321.11756079245993
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064737988429022772
+
+
+# name: minimum
+# type: scalar
+0.064692435914763424
+
+
+# name: maximum
+# type: scalar
+0.06485233621017214
+
+
+# name: std
+# type: scalar
+2.3343652326636552e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015990029540871586
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011434778114936817
+
+
+# name: peakToPeakPpm
+# type: scalar
+2469.9608265404609
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1766.3165619478032
+
+
+# name: standardDeviationPpm
+# type: scalar
+360.58661835361153
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064855937986555159
+
+
+# name: minimum
+# type: scalar
+0.064801040425603168
+
+
+# name: maximum
+# type: scalar
+0.064972844323054738
+
+
+# name: std
+# type: scalar
+2.4907147701752231e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017180389745156954
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011690633649957816
+
+
+# name: peakToPeakPpm
+# type: scalar
+2649.007982695201
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1802.5540934095072
+
+
+# name: standardDeviationPpm
+# type: scalar
+384.03804609094641
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065030907585337569
+
+
+# name: minimum
+# type: scalar
+0.064953169152520973
+
+
+# name: maximum
+# type: scalar
+0.065124353902895227
+
+
+# name: std
+# type: scalar
+2.4187747794170286e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017118475037425362
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.3446317557657754e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2632.3598536528871
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1436.9523819890062
+
+
+# name: standardDeviationPpm
+# type: scalar
+371.94233776346471
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065238283873782124
+
+
+# name: minimum
+# type: scalar
+0.06516986223914556
+
+
+# name: maximum
+# type: scalar
+0.065344985296590566
+
+
+# name: std
+# type: scalar
+2.3088717354955751e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017512305744500634
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010670142280844175
+
+
+# name: peakToPeakPpm
+# type: scalar
+2684.3602720117624
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1635.5645254997698
+
+
+# name: standardDeviationPpm
+# type: scalar
+353.91362224711452
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065119241821655655
+
+
+# name: minimum
+# type: scalar
+0.06504290462229026
+
+
+# name: maximum
+# type: scalar
+0.065223345950100611
+
+
+# name: std
+# type: scalar
+2.4428204358807011e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00018044132781035171
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010410412844495676
+
+
+# name: peakToPeakPpm
+# type: scalar
+2770.9371725262508
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1598.6692340502118
+
+
+# name: standardDeviationPpm
+# type: scalar
+375.13035587406546
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064912958027805071
+
+
+# name: minimum
+# type: scalar
+0.064827279620794653
+
+
+# name: maximum
+# type: scalar
+0.065003845790012824
+
+
+# name: std
+# type: scalar
+2.6539020118924509e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017656616921817025
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.0887762207753076e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2720.0450354232698
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1400.1482133786269
+
+
+# name: standardDeviationPpm
+# type: scalar
+408.8400979594349
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064534758180955817
+
+
+# name: minimum
+# type: scalar
+0.064483275580541635
+
+
+# name: maximum
+# type: scalar
+0.064635669444404978
+
+
+# name: std
+# type: scalar
+2.0349821303991665e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015239386386334264
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010091126344916046
+
+
+# name: peakToPeakPpm
+# type: scalar
+2361.4230247214905
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1563.6730700408721
+
+
+# name: standardDeviationPpm
+# type: scalar
+315.33117776517662
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064447282766077627
+
+
+# name: minimum
+# type: scalar
+0.064393543475345066
+
+
+# name: maximum
+# type: scalar
+0.064537200963296001
+
+
+# name: std
+# type: scalar
+1.8810126960850522e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014365748795093503
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.9918197218374907e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2229.0697417354945
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1395.2209210239055
+
+
+# name: standardDeviationPpm
+# type: scalar
+291.86842568871486
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065620581903806596
+
+
+# name: minimum
+# type: scalar
+0.065517033382304302
+
+
+# name: maximum
+# type: scalar
+0.065717032997598693
+
+
+# name: std
+# type: scalar
+3.2445496934487624e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00019999961529439114
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010354852150229465
+
+
+# name: peakToPeakPpm
+# type: scalar
+3047.8183748442093
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1577.9884679182933
+
+
+# name: standardDeviationPpm
+# type: scalar
+494.44085976027424
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.065500439683676789
+
+
+# name: minimum
+# type: scalar
+0.065389002528652665
+
+
+# name: maximum
+# type: scalar
+0.065594254447918915
+
+
+# name: std
+# type: scalar
+3.5438358619024303e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020525191926624997
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011143715502412443
+
+
+# name: peakToPeakPpm
+# type: scalar
+3133.5960530567299
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1701.3191905625549
+
+
+# name: standardDeviationPpm
+# type: scalar
+541.04001118416636
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064331495114112541
+
+
+# name: minimum
+# type: scalar
+0.064269774358131637
+
+
+# name: maximum
+# type: scalar
+0.064418931305788574
+
+
+# name: std
+# type: scalar
+1.9900280193949317e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014915694765693654
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.7436191676032449e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2318.5680263199056
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1359.1506232046422
+
+
+# name: standardDeviationPpm
+# type: scalar
+309.33961908781669
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064272313167295203
+
+
+# name: minimum
+# type: scalar
+0.064197503508390888
+
+
+# name: maximum
+# type: scalar
+0.064385691383455262
+
+
+# name: std
+# type: scalar
+2.9178534782160745e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00018818787506437451
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011337821616005939
+
+
+# name: peakToPeakPpm
+# type: scalar
+2927.9773169908785
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1764.0288729759238
+
+
+# name: standardDeviationPpm
+# type: scalar
+453.9829569570893
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064071056114079886
+
+
+# name: minimum
+# type: scalar
+0.064016835164442495
+
+
+# name: maximum
+# type: scalar
+0.064170708478663449
+
+
+# name: std
+# type: scalar
+2.2740327176843193e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015387331422095363
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.9652364583563413e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2401.6041494146575
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1555.341376082989
+
+
+# name: standardDeviationPpm
+# type: scalar
+354.92355762567041
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064156525515330104
+
+
+# name: minimum
+# type: scalar
+0.064091044204719047
+
+
+# name: maximum
+# type: scalar
+0.064267421725947849
+
+
+# name: std
+# type: scalar
+2.6436371230731545e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00017637752122880157
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011089621061774468
+
+
+# name: peakToPeakPpm
+# type: scalar
+2749.1750809768591
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1728.5258159942935
+
+
+# name: standardDeviationPpm
+# type: scalar
+412.0605194621179
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063956337846948152
+
+
+# name: minimum
+# type: scalar
+0.063911433908993759
+
+
+# name: maximum
+# type: scalar
+0.064053545998480899
+
+
+# name: std
+# type: scalar
+2.0655644747835465e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014211208948713971
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.720815153274609e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2222.0173054189495
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1519.914285357798
+
+
+# name: standardDeviationPpm
+# type: scalar
+322.96478258754934
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063869794968785767
+
+
+# name: minimum
+# type: scalar
+0.063836322884553751
+
+
+# name: maximum
+# type: scalar
+0.063955690425097245
+
+
+# name: std
+# type: scalar
+1.7521090607807207e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00011936754054349408
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.5895456311477214e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1868.9200521440689
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1344.8525449855561
+
+
+# name: standardDeviationPpm
+# type: scalar
+274.32514252425671
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063756138360686221
+
+
+# name: minimum
+# type: scalar
+0.063716603812165942
+
+
+# name: maximum
+# type: scalar
+0.063839627063625309
+
+
+# name: std
+# type: scalar
+1.6704276114931237e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.0001230232514593671
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.3488702939088499e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1929.5906970304618
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1309.5006235598785
+
+
+# name: standardDeviationPpm
+# type: scalar
+262.00263291403405
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063694825370003788
+
+
+# name: minimum
+# type: scalar
+0.06360213952702426
+
+
+# name: maximum
+# type: scalar
+0.063804180845256783
+
+
+# name: std
+# type: scalar
+3.4987307471691583e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020204131823252369
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010935547525299516
+
+
+# name: peakToPeakPpm
+# type: scalar
+3172.0209147111077
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1716.8659246296424
+
+
+# name: standardDeviationPpm
+# type: scalar
+549.29591640215699
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.06358116876190377
+
+
+# name: minimum
+# type: scalar
+0.063497786682652851
+
+
+# name: maximum
+# type: scalar
+0.063688117483784806
+
+
+# name: std
+# type: scalar
+3.164868225759316e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00019033080113195489
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010694872188103666
+
+
+# name: peakToPeakPpm
+# type: scalar
+2993.5090033449696
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1682.0817226800907
+
+
+# name: standardDeviationPpm
+# type: scalar
+497.76817371995605
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063496667513430416
+
+
+# name: minimum
+# type: scalar
+0.063425569226529865
+
+
+# name: maximum
+# type: scalar
+0.063592060592412611
+
+
+# name: std
+# type: scalar
+2.7256526251982683e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00016649136588274549
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.5393078982194957e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2622.0488791404728
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1502.332054859698
+
+
+# name: standardDeviationPpm
+# type: scalar
+429.25916145469455
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063384064830795575
+
+
+# name: minimum
+# type: scalar
+0.063322255207154607
+
+
+# name: maximum
+# type: scalar
+0.063477088275585042
+
+
+# name: std
+# type: scalar
+2.4205498439330045e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00015483306843043498
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.302344478946678e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2442.7759381441297
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1467.6156386907946
+
+
+# name: standardDeviationPpm
+# type: scalar
+381.88618076084072
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063298524898549605
+
+
+# name: minimum
+# type: scalar
+0.063249161360252507
+
+
+# name: maximum
+# type: scalar
+0.06337993168644987
+
+
+# name: std
+# type: scalar
+1.9963774862590421e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00013077032619736306
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.140678790026501e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2065.9300735199199
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1286.0771721100616
+
+
+# name: standardDeviationPpm
+# type: scalar
+315.39083880053988
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063186968402069277
+
+
+# name: minimum
+# type: scalar
+0.063146876631790569
+
+
+# name: maximum
+# type: scalar
+0.063266042327321595
+
+
+# name: std
+# type: scalar
+1.7532502861148515e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00011916569553102607
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+7.9073925252318156e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+1885.9220270349856
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1251.427742966833
+
+
+# name: standardDeviationPpm
+# type: scalar
+277.47023325420929
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063123555299767209
+
+
+# name: minimum
+# type: scalar
+0.063014978002723029
+
+
+# name: maximum
+# type: scalar
+0.063228422106609367
+
+
+# name: std
+# type: scalar
+4.1152374476950996e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00021344410388633717
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010857729704417951
+
+
+# name: peakToPeakPpm
+# type: scalar
+3381.3701220204293
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1720.0757550577941
+
+
+# name: standardDeviationPpm
+# type: scalar
+651.93372397233725
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.063011998803287103
+
+
+# name: minimum
+# type: scalar
+0.062912693274261092
+
+
+# name: maximum
+# type: scalar
+0.063114532747481092
+
+
+# name: std
+# type: scalar
+3.7525957420319916e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00020183947322000018
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010253394419398876
+
+
+# name: peakToPeakPpm
+# type: scalar
+3203.191091431795
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1627.2130092886362
+
+
+# name: standardDeviationPpm
+# type: scalar
+595.53669353466569
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062928534474919362
+
+
+# name: minimum
+# type: scalar
+0.062842517499722736
+
+
+# name: maximum
+# type: scalar
+0.063019216645898643
+
+
+# name: std
+# type: scalar
+3.26467129918846e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.0001766991461759071
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+9.0682170979280996e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2807.9335972194281
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1441.0342102504078
+
+
+# name: standardDeviationPpm
+# type: scalar
+518.79029544055561
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062818016421509013
+
+
+# name: minimum
+# type: scalar
+0.062741252580980317
+
+
+# name: maximum
+# type: scalar
+0.062906402147149029
+
+
+# name: std
+# type: scalar
+2.9142345125156955e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00016514956616871246
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+8.8385725640016677e-05
+
+
+# name: peakToPeakPpm
+# type: scalar
+2629.0159348642683
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1407.0123616598823
+
+
+# name: standardDeviationPpm
+# type: scalar
+463.91699046356007
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062558576970086058
+
+
+# name: minimum
+# type: scalar
+0.062436040490160043
+
+
+# name: maximum
+# type: scalar
+0.062658517748251291
+
+
+# name: std
+# type: scalar
+4.7120834845471368e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00022247725809124846
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00012253647992601507
+
+
+# name: peakToPeakPpm
+# type: scalar
+3556.3030501418139
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1958.7478785620228
+
+
+# name: standardDeviationPpm
+# type: scalar
+753.22740905700857
+
+
+
+
+# name: <cell-element>
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.062449089614801764
+
+
+# name: minimum
+# type: scalar
+0.06233578595367565
+
+
+# name: maximum
+# type: scalar
+0.062546770004615074
+
+
+# name: std
+# type: scalar
+4.3350790963911044e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00021098405093942368
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00011330366112611429
+
+
+# name: peakToPeakPpm
+# type: scalar
+3378.4968242261766
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1814.3364751190688
+
+
+# name: standardDeviationPpm
+# type: scalar
+694.17810942172616
+
+
+
+
+
+
+
+# name: maximumPerpendicular
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+6.4110109617329883e-05
+
+
+# name: <cell-element>
+# type: scalar
+6.1721513760037294e-05
+
+
+# name: <cell-element>
+# type: scalar
+6.5005581110586888e-05
+
+
+# name: <cell-element>
+# type: scalar
+0.00012515055889624591
+
+
+# name: <cell-element>
+# type: scalar
+0.00010638988102320694
+
+
+# name: <cell-element>
+# type: scalar
+0.0001215032525226984
+
+
+# name: <cell-element>
+# type: scalar
+0.00014030122285089405
+
+
+# name: <cell-element>
+# type: scalar
+7.5927985396457472e-05
+
+
+# name: <cell-element>
+# type: scalar
+8.1214257033483729e-05
+
+
+# name: <cell-element>
+# type: scalar
+0.00017538931316330561
+
+
+# name: <cell-element>
+# type: scalar
+0.0001949002009089847
+
+
+# name: <cell-element>
+# type: scalar
+9.6426078688218974e-05
+
+
+# name: <cell-element>
+# type: scalar
+9.2506665335380023e-05
+
+
+# name: <cell-element>
+# type: scalar
+6.5960113548479943e-05
+
+
+# name: <cell-element>
+# type: scalar
+8.000213810208181e-05
+
+
+# name: <cell-element>
+# type: scalar
+5.3468395127492246e-05
+
+
+# name: <cell-element>
+# type: scalar
+4.6411151098798309e-05
+
+
+# name: <cell-element>
+# type: scalar
+5.7577229638956764e-05
+
+
+# name: <cell-element>
+# type: scalar
+0.00012078808012418039
+
+
+# name: <cell-element>
+# type: scalar
+0.00010479983340668571
+
+
+# name: <cell-element>
+# type: scalar
+8.9388642579945503e-05
+
+
+# name: <cell-element>
+# type: scalar
+7.6930351279946982e-05
+
+
+# name: <cell-element>
+# type: scalar
+6.1303838588499537e-05
+
+
+# name: <cell-element>
+# type: scalar
+4.886600718957452e-05
+
+
+# name: <cell-element>
+# type: scalar
+0.0001529861460377106
+
+
+# name: <cell-element>
+# type: scalar
+0.00013676898785186756
+
+
+# name: <cell-element>
+# type: scalar
+0.00011887793370235653
+
+
+# name: <cell-element>
+# type: scalar
+0.00010267953990041505
+
+
+# name: <cell-element>
+# type: scalar
+0.00018178154938464775
+
+
+# name: <cell-element>
+# type: scalar
+0.00016560523557408811
+
+
+
+
+
+# name: maximumPerpendicularPpm
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+991.62407393644457
+
+
+# name: <cell-element>
+# type: scalar
+953.40481264602602
+
+
+# name: <cell-element>
+# type: scalar
+1002.3072518406902
+
+
+# name: <cell-element>
+# type: scalar
+1924.4777385964398
+
+
+# name: <cell-element>
+# type: scalar
+1630.788853912685
+
+
+# name: <cell-element>
+# type: scalar
+1865.8575691558292
+
+
+# name: <cell-element>
+# type: scalar
+2161.3741057188504
+
+
+# name: <cell-element>
+# type: scalar
+1176.5439524188964
+
+
+# name: <cell-element>
+# type: scalar
+1260.1656220770903
+
+
+# name: <cell-element>
+# type: scalar
+2672.777943130814
+
+
+# name: <cell-element>
+# type: scalar
+2975.5541820540589
+
+
+# name: <cell-element>
+# type: scalar
+1498.893615398144
+
+
+# name: <cell-element>
+# type: scalar
+1439.29246848963
+
+
+# name: <cell-element>
+# type: scalar
+1029.4837337829924
+
+
+# name: <cell-element>
+# type: scalar
+1246.9835544738451
+
+
+# name: <cell-element>
+# type: scalar
+836.01398268623814
+
+
+# name: <cell-element>
+# type: scalar
+726.65254994423537
+
+
+# name: <cell-element>
+# type: scalar
+903.08523105329243
+
+
+# name: <cell-element>
+# type: scalar
+1896.3558842779848
+
+
+# name: <cell-element>
+# type: scalar
+1648.2839250772304
+
+
+# name: <cell-element>
+# type: scalar
+1407.7688952228875
+
+
+# name: <cell-element>
+# type: scalar
+1213.7174548949617
+
+
+# name: <cell-element>
+# type: scalar
+968.48759040827508
+
+
+# name: <cell-element>
+# type: scalar
+773.35575462899033
+
+
+# name: <cell-element>
+# type: scalar
+2423.5975652519805
+
+
+# name: <cell-element>
+# type: scalar
+2170.5223555633779
+
+
+# name: <cell-element>
+# type: scalar
+1889.0938965140051
+
+
+# name: <cell-element>
+# type: scalar
+1634.5553566562799
+
+
+# name: <cell-element>
+# type: scalar
+2905.7799156431579
+
+
+# name: <cell-element>
+# type: scalar
+2651.842765924333
+
+
+
+
+
+# name: minimumMagnitude
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+0.064608102254728447
+
+
+# name: <cell-element>
+# type: scalar
+0.064692435914763424
+
+
+# name: <cell-element>
+# type: scalar
+0.064801040425603168
+
+
+# name: <cell-element>
+# type: scalar
+0.064953169152520973
+
+
+# name: <cell-element>
+# type: scalar
+0.06516986223914556
+
+
+# name: <cell-element>
+# type: scalar
+0.06504290462229026
+
+
+# name: <cell-element>
+# type: scalar
+0.064827279620794653
+
+
+# name: <cell-element>
+# type: scalar
+0.064483275580541635
+
+
+# name: <cell-element>
+# type: scalar
+0.064393543475345066
+
+
+# name: <cell-element>
+# type: scalar
+0.065517033382304302
+
+
+# name: <cell-element>
+# type: scalar
+0.065389002528652665
+
+
+# name: <cell-element>
+# type: scalar
+0.064269774358131637
+
+
+# name: <cell-element>
+# type: scalar
+0.064197503508390888
+
+
+# name: <cell-element>
+# type: scalar
+0.064016835164442495
+
+
+# name: <cell-element>
+# type: scalar
+0.064091044204719047
+
+
+# name: <cell-element>
+# type: scalar
+0.063911433908993759
+
+
+# name: <cell-element>
+# type: scalar
+0.063836322884553751
+
+
+# name: <cell-element>
+# type: scalar
+0.063716603812165942
+
+
+# name: <cell-element>
+# type: scalar
+0.06360213952702426
+
+
+# name: <cell-element>
+# type: scalar
+0.063497786682652851
+
+
+# name: <cell-element>
+# type: scalar
+0.063425569226529865
+
+
+# name: <cell-element>
+# type: scalar
+0.063322255207154607
+
+
+# name: <cell-element>
+# type: scalar
+0.063249161360252507
+
+
+# name: <cell-element>
+# type: scalar
+0.063146876631790569
+
+
+# name: <cell-element>
+# type: scalar
+0.063014978002723029
+
+
+# name: <cell-element>
+# type: scalar
+0.062912693274261092
+
+
+# name: <cell-element>
+# type: scalar
+0.062842517499722736
+
+
+# name: <cell-element>
+# type: scalar
+0.062741252580980317
+
+
+# name: <cell-element>
+# type: scalar
+0.062436040490160043
+
+
+# name: <cell-element>
+# type: scalar
+0.06233578595367565
+
+
+
+
+
+# name: minimumPosition
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0
+
+
+
+
+
+# name: maximumMagnitude
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+0.064755064205282417
+
+
+# name: <cell-element>
+# type: scalar
+0.064852341549579709
+
+
+# name: <cell-element>
+# type: scalar
+0.064972844672463073
+
+
+# name: <cell-element>
+# type: scalar
+0.065124460961071232
+
+
+# name: <cell-element>
+# type: scalar
+0.065345048481677284
+
+
+# name: <cell-element>
+# type: scalar
+0.065223439416089657
+
+
+# name: <cell-element>
+# type: scalar
+0.06500399156015528
+
+
+# name: <cell-element>
+# type: scalar
+0.064635693172930483
+
+
+# name: <cell-element>
+# type: scalar
+0.064537233885931494
+
+
+# name: <cell-element>
+# type: scalar
+0.065717267041612792
+
+
+# name: <cell-element>
+# type: scalar
+0.065594544000752417
+
+
+# name: <cell-element>
+# type: scalar
+0.064418987135318739
+
+
+# name: <cell-element>
+# type: scalar
+0.064385707929715305
+
+
+# name: <cell-element>
+# type: scalar
+0.064170710218718285
+
+
+# name: <cell-element>
+# type: scalar
+0.064267427204294778
+
+
+# name: <cell-element>
+# type: scalar
+0.064053546170495732
+
+
+# name: <cell-element>
+# type: scalar
+0.063955692583274076
+
+
+# name: <cell-element>
+# type: scalar
+0.063839637362891666
+
+
+# name: <cell-element>
+# type: scalar
+0.06380425117153668
+
+
+# name: <cell-element>
+# type: scalar
+0.06368816174366021
+
+
+# name: <cell-element>
+# type: scalar
+0.06359209022114376
+
+
+# name: <cell-element>
+# type: scalar
+0.063477101994604088
+
+
+# name: <cell-element>
+# type: scalar
+0.063379937747871457
+
+
+# name: <cell-element>
+# type: scalar
+0.063266042841482767
+
+
+# name: <cell-element>
+# type: scalar
+0.06322857503961124
+
+
+# name: <cell-element>
+# type: scalar
+0.063114645712657916
+
+
+# name: <cell-element>
+# type: scalar
+0.063019301858139878
+
+
+# name: <cell-element>
+# type: scalar
+0.062906458210859509
+
+
+# name: <cell-element>
+# type: scalar
+0.062658774142510462
+
+
+# name: <cell-element>
+# type: scalar
+0.062546973655632984
+
+
+
+
+
+# name: maximumPosition
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+
+
+
+# name: maximumPerpendicularPosition
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.015000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.014999999999999999 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.014999999999999999
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.019999999999999997 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.019999999999999997 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.019999999999999997 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.02 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.019999999999999997 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.02 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.02 0 -0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.015000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.015000000000000001 0 0.025000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.019999999999999997
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 0.014999999999999999
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.025000000000000001 0 -0.015000000000000001
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+# name: <cell-element>
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.02
+
+
+
+
+
+# name: objective
+# type: cell
+# rows: 30
+# columns: 1
+# name: <cell-element>
+# type: scalar
+2739.844159059865
+
+
+# name: <cell-element>
+# type: scalar
+2818.0246837064169
+
+
+# name: <cell-element>
+# type: scalar
+2894.383001126927
+
+
+# name: <cell-element>
+# type: scalar
+2919.4626120804292
+
+
+# name: <cell-element>
+# type: scalar
+2936.91287634225
+
+
+# name: <cell-element>
+# type: scalar
+3052.7690074528332
+
+
+# name: <cell-element>
+# type: scalar
+3058.5843689110202
+
+
+# name: <cell-element>
+# type: scalar
+3070.5928154938183
+
+
+# name: <cell-element>
+# type: scalar
+3151.6359034549696
+
+
+# name: <cell-element>
+# type: scalar
+3442.2928967589401
+
+
+# name: <cell-element>
+# type: scalar
+3570.8464700351042
+
+
+# name: <cell-element>
+# type: scalar
+3604.4041367892441
+
+
+# name: <cell-element>
+# type: scalar
+4438.9669427304361
+
+
+# name: <cell-element>
+# type: scalar
+4635.7556632165069
+
+
+# name: <cell-element>
+# type: scalar
+4660.8655772983757
+
+
+# name: <cell-element>
+# type: scalar
+4964.4168222637491
+
+
+# name: <cell-element>
+# type: scalar
+5033.5410076210728
+
+
+# name: <cell-element>
+# type: scalar
+5747.5473673374208
+
+
+# name: <cell-element>
+# type: scalar
+7531.9324799606711
+
+
+# name: <cell-element>
+# type: scalar
+8048.1173498894877
+
+
+# name: <cell-element>
+# type: scalar
+8219.7023194576832
+
+
+# name: <cell-element>
+# type: scalar
+8840.2723915201641
+
+
+# name: <cell-element>
+# type: scalar
+9093.8163220395054
+
+
+# name: <cell-element>
+# type: scalar
+9812.6998198579986
+
+
+# name: <cell-element>
+# type: scalar
+12122.81410353968
+
+
+# name: <cell-element>
+# type: scalar
+12924.9875236672
+
+
+# name: <cell-element>
+# type: scalar
+13283.932833858678
+
+
+# name: <cell-element>
+# type: scalar
+14178.026409335524
+
+
+# name: <cell-element>
+# type: scalar
+18146.769974406139
+
+
+# name: <cell-element>
+# type: scalar
+19221.737241330873
+
+
+
+
+
+
+
+# name: best
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 14
+# name: gaps
+# type: matrix
+# rows: 1
+# columns: 4
+ 0.016 0.010999999999999999 0.0030000000000000001 0
+
+
+# name: Z0
+# type: matrix
+# rows: 1
+# columns: 8
+ -0.127 -0.097000000000000003 -0.064000000000000001 -0.023 0.023 0.064000000000000001 0.097000000000000003 0.127
+
+
+# name: Bcentre
+# type: scalar
+0.064643378826791401
+
+
+# name: eB0
+# type: matrix
+# rows: 1
+# columns: 3
+ 1 -1.7285738017962699e-17 1.4940885449298773e-17
+
+
+# name: statsMagnitude
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064651626863829886
+
+
+# name: minimum
+# type: scalar
+0.064608102254728447
+
+
+# name: maximum
+# type: scalar
+0.064755064205282417
+
+
+# name: std
+# type: scalar
+2.0764524747960314e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014696195055396988
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010343734145253081
+
+
+# name: peakToPeakPpm
+# type: scalar
+2273.1361557769164
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1599.9186172127102
+
+
+# name: standardDeviationPpm
+# type: scalar
+321.17559534417956
+
+
+
+
+# name: statsParallel
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 10
+# name: numberPoints
+# type: scalar
+891
+
+
+# name: mean
+# type: scalar
+0.064651622933712877
+
+
+# name: minimum
+# type: scalar
+0.064608102254728447
+
+
+# name: maximum
+# type: scalar
+0.064755054319753494
+
+
+# name: std
+# type: scalar
+2.0760771457747742e-05
+
+
+# name: peakToPeak
+# type: scalar
+0.00014695206502504665
+
+
+# name: maximumAbsoluteDeviation
+# type: scalar
+0.00010343138604061719
+
+
+# name: peakToPeakPpm
+# type: scalar
+2272.9833893839941
+
+
+# name: maximumAbsolutePpm
+# type: scalar
+1599.826599042457
+
+
+# name: standardDeviationPpm
+# type: scalar
+321.11756079245993
+
+
+
+
+# name: maximumPerpendicular
+# type: scalar
+6.4110109617329883e-05
+
+
+# name: maximumPerpendicularPpm
+# type: scalar
+991.62407393644457
+
+
+# name: minimumMagnitude
+# type: scalar
+0.064608102254728447
+
+
+# name: minimumPosition
+# type: matrix
+# rows: 1
+# columns: 3
+ 0 0 -0.025000000000000001
+
+
+# name: maximumMagnitude
+# type: scalar
+0.064755064205282417
+
+
+# name: maximumPosition
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.025000000000000001 0 -0.025000000000000001
+
+
+# name: maximumPerpendicularPosition
+# type: matrix
+# rows: 1
+# columns: 3
+ -0.015000000000000001 0 0.025000000000000001
+
+
+# name: objective
+# type: scalar
+2739.844159059865
+
+
+
+
+
+
